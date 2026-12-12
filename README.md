@@ -15,15 +15,15 @@
 
 ---
 
-### One moodboard, two formats · 从产品 UI 到立项 PPT
+### Pick a feeling · 先看感觉
 
-[![Halfday mobile UI and pitch deck](https://raw.githubusercontent.com/buttonsprite/visual-direction-moodboard/main/docs/work-en.jpg)](https://buttonsprite.github.io/visual-direction-moodboard/work.html)
+**[Make a moodboard](https://buttonsprite.github.io/visual-direction-moodboard/feel/?lang=en)** · **[在线选图](https://buttonsprite.github.io/visual-direction-moodboard/feel/?lang=zh)** · [GitHub & Skill](https://github.com/buttonsprite/visual-direction-moodboard)
 
-I took one detail from a painting, an afternoon with no hurry, and used it to plan a walking app and its pitch deck. You can try the UI, edit the slides and take both style guides with you.
+[![A festival pitch starts with a skateboard in midair · 从滑板腾空的一瞬开始找感觉](https://raw.githubusercontent.com/buttonsprite/visual-direction-moodboard/main/docs/feel-en.jpg)](https://buttonsprite.github.io/visual-direction-moodboard/feel/)
 
-我喜欢画里那种一下午都不着急的感觉。做成散步 App，首页先给一条路线。拿去开立项会，每页只讲一个判断。两份规范都写清了配色、字号和留白。
+For a festival pitch, I’d start with the moment a skateboard leaves the ground. Pick a few images, jot down what you like and share your board. No sign-in needed.
 
-[Mobile UI](https://buttonsprite.github.io/visual-direction-moodboard/work.html?lang=en#ui) · [PowerPoint](https://buttonsprite.github.io/visual-direction-moodboard/work.html?lang=en#ppt) · [产品界面](https://buttonsprite.github.io/visual-direction-moodboard/work.html?lang=zh#ui) · [立项 PPT](https://buttonsprite.github.io/visual-direction-moodboard/work.html?lang=zh#ppt) · [装修选材](https://buttonsprite.github.io/visual-direction-moodboard/work.html?lang=zh#room) · [Get the Skill](https://github.com/buttonsprite/visual-direction-moodboard)
+做音乐节提案，我想从滑板腾空的那一瞬开始。挑几张图，写下喜欢的细节，就可以把方向发给一起做事的人。[看一组示例](https://buttonsprite.github.io/visual-direction-moodboard/feel/?lang=zh#board=0:sport-0,0:gigs-2,1:sea-0)。
 
 ---
 
@@ -34,7 +34,7 @@ I’m trying 100 small life experiments with AI, from travel maps to photo tools
 
 | No. | Experiment / 实验项目 | What It Does / 做什么的 | Type | Status | Stars |
 | :-: | :--- | :--- | :---: | :---: | :---: |
-| **01** | [**visual-direction-moodboard**](https://github.com/buttonsprite/visual-direction-moodboard) | Turn visual references into style guides for a product, pitch or room<br/>一起看图，给产品 UI、PPT 和装修定风格、写规范 | Agent Skill | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/visual-direction-moodboard?style=flat-square&color=111111) |
+| **01** | [**visual-direction-moodboard**](https://github.com/buttonsprite/visual-direction-moodboard) | Collect visual references by feeling and share a moodboard<br/>按感觉找图，和同事一起给 PPT、App 或游戏定调 | Agent Skill | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/visual-direction-moodboard?style=flat-square&color=111111) |
 | **02** | [**interactive-trip-planner**](https://github.com/buttonsprite/interactive-trip-planner) | Turn personal taste & local-language research into editable interactive travel maps<br/>把生活品味与当地语言资料变成可随时修改的交互式旅行地图 | Agent Skill | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/interactive-trip-planner?style=flat-square&color=111111) |
 | **03** | [**photo-ink-character**](https://github.com/buttonsprite/photo-ink-character) | Keep real photo background & foreground occlusion — turn only people into warm-paper ink characters<br/>保留真实风景与遮挡，只把照片里的人变成可爱暖白纸片简笔小人 | Agent Skill | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/photo-ink-character?style=flat-square&color=111111) |
 | **04** | [**bazi-true-solar-mcp**](https://github.com/buttonsprite/bazi-true-solar-mcp) | Zero-dependency True Solar Time, historical DST & BaZi MCP/A2A server (powers [Wish by Wish](https://mywishbywish.com/en))<br/>零依赖真太阳时与八字排盘 MCP/A2A 开源引擎（驱动独立产品「所愿」） | MCP / A2A | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/bazi-true-solar-mcp?style=flat-square&color=111111) |
