@@ -5,7 +5,7 @@
 # Hi, I'm Buttonsprite（按钮精）
 
 **Making everyday life a little more interesting with AI.**  
-用 AI 给生活来点意思。 · Live Experiments：`04 / 100`
+用 AI 给生活来点意思。 · Life Experiments · `04 / 100`
 
 [![GitHub followers](https://img.shields.io/github/followers/buttonsprite?style=flat-square&label=Followers&color=111111)](https://github.com/buttonsprite?tab=followers)
 [![Xiaohongshu](https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E6%8C%89%E9%92%AE%E7%B2%BE-FF2442?style=flat-square)](https://xhslink.cn/o/4mAsilbtblo)
@@ -15,21 +15,26 @@
 
 ---
 
-### What I'm Building / 正在做什么
+### Which summer do you remember? · 你记得的夏天是什么样的？
 
-I believe AI shouldn't just generate generic SaaS or "AI slop". I use AI agents (Codex, Claude Code, Antigravity) to run **100 small life experiments** — turning personal taste, travel, photography, and playful daydreams into open-source agent skills, MCP servers, indie apps, and tiny hardware.
+[![Choose a painting, tell your photographer or AI what you like, and take the moodboard with you](https://raw.githubusercontent.com/buttonsprite/visual-direction-moodboard/main/docs/en.jpg)](https://buttonsprite.github.io/visual-direction-moodboard/)
 
-我相信 AI 不该只用来生产千篇一律的默认模板。我用 AI Agent 做 **100 场生活实验**——把旅行、影像、审美和日常里的小念头，变成真正称手的开源 Skill、MCP 工具、独立产品和桌面小硬件。
+I made a moodboard you can share with a photographer, a designer or an AI. Pick the part you like, even if it's just the wind in the wheat.
+
+我做了一张可以自己选图的情绪板。你可以只喜欢麦田里的风，把它交给摄影师、设计师或 AI，剩下的留给他们发挥。
+
+[Try it](https://buttonsprite.github.io/visual-direction-moodboard/?lang=en) · [中文选图](https://buttonsprite.github.io/visual-direction-moodboard/?lang=zh) · [Get the Skill](https://github.com/buttonsprite/visual-direction-moodboard)
 
 ---
 
 ### Life Experiments / 生活实验清单（04 / 100）
 
-> Every experiment is a real deliverable — an open-source Agent Skill / MCP server, a working web/iOS product, or a physical prototype.
+I’m trying 100 small life experiments with AI, from travel maps to photo tools and tiny hardware.<br/>
+我在用 AI 做 100 场生活实验，把旅行、拍照和日常的小念头变成能用的东西。
 
 | No. | Experiment / 实验项目 | What It Does / 做什么的 | Type | Status | Stars |
 | :-: | :--- | :--- | :---: | :---: | :---: |
-| **01** | [**visual-direction-moodboard**](https://github.com/buttonsprite/visual-direction-moodboard) | Less AI slop: collaborative moodboard skill built from real design references before writing UI code<br/>减少 AI 味：先看真实设计作品再动手画面的共创情绪板 Skill | Agent Skill | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/visual-direction-moodboard?style=flat-square&color=111111) |
+| **01** | [**visual-direction-moodboard**](https://github.com/buttonsprite/visual-direction-moodboard) | Find your style through real references for a wedding, room, photo shoot, video or product<br/>一起看图，给婚礼、家、摄影、视频和产品定调 | Agent Skill | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/visual-direction-moodboard?style=flat-square&color=111111) |
 | **02** | [**interactive-trip-planner**](https://github.com/buttonsprite/interactive-trip-planner) | Turn personal taste & local-language research into editable interactive travel maps<br/>把生活品味与当地语言资料变成可随时修改的交互式旅行地图 | Agent Skill | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/interactive-trip-planner?style=flat-square&color=111111) |
 | **03** | [**photo-ink-character**](https://github.com/buttonsprite/photo-ink-character) | Keep real photo background & foreground occlusion — turn only people into warm-paper ink characters<br/>保留真实风景与遮挡，只把照片里的人变成可爱暖白纸片简笔小人 | Agent Skill | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/photo-ink-character?style=flat-square&color=111111) |
 | **04** | [**bazi-true-solar-mcp**](https://github.com/buttonsprite/bazi-true-solar-mcp) | Zero-dependency True Solar Time, historical DST & BaZi MCP/A2A server (powers [Wish by Wish](https://mywishbywish.com/en))<br/>零依赖真太阳时与八字排盘 MCP/A2A 开源引擎（驱动独立产品「所愿」） | MCP / A2A | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/bazi-true-solar-mcp?style=flat-square&color=111111) |
