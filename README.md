@@ -4,14 +4,35 @@
 
 # Hi, I'm Buttonsprite（按钮精）
 
-**Making everyday life a little more interesting with AI.**  
-用 AI 给生活来点意思。 · Life Experiments · `04 / 100`
+**Making work and everyday life a little more interesting with AI.**  
+按钮精的 AI 工位 · 用 AI 给生活来点意思 · Life Experiments `04 / 100`
 
 [![GitHub followers](https://img.shields.io/github/followers/buttonsprite?style=flat-square&label=Followers&color=111111)](https://github.com/buttonsprite?tab=followers)
 [![Xiaohongshu](https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E6%8C%89%E9%92%AE%E7%B2%BE-FF2442?style=flat-square)](https://xhslink.cn/o/4mAsilbtblo)
 [![Wish by Wish](https://img.shields.io/badge/Live%20Product-Wish%20by%20Wish-1A1917?style=flat-square)](https://mywishbywish.com/en)
 
 </div>
+
+---
+
+### Wishboard · 选好模板，复制给 AI
+
+**[在线选模板 · Try Live](https://buttonsprite.github.io/wishboard/)** · **[看 84 个图表组件](https://buttonsprite.github.io/wishboard/#components)** · [GitHub & Skill](https://github.com/buttonsprite/wishboard) · ![Stars](https://img.shields.io/github/stars/buttonsprite/wishboard?style=flat-square&color=111111)
+
+[![Wishboard · 5 种布局、36 套风格、84 个组件](https://raw.githubusercontent.com/buttonsprite/wishboard/main/assets/brand/gallery.png)](https://buttonsprite.github.io/wishboard/)
+
+Hand your data to AI, pick the style you like in 3 multiple-choice questions — 5 layouts, 36 visual themes, and 84 components for interactive boards, chat briefs, and team reports.
+
+把表格交给 AI，只做 3 道选择题：选想看的问题、看同一份数据的多套风格小样、选交互看板 / 群简报 / 团队复盘交付。内置 5 种布局、36 套设计风格、84 个组件，自动排除合计行，支持换表自动更新。
+
+---
+
+### Wish Working · AI 工位开源工具
+
+| Project / 项目 | What It Does / 做什么的 | Type | Status | Stars |
+| :--- | :--- | :---: | :---: | :---: |
+| [**wishboard**](https://github.com/buttonsprite/wishboard) | Dashboard templates & local-first data skill for AI agents (36 styles, 84 components)<br/>给 AI 用的交互数据看板 Skill：3 道选择题出看板、简报和团队复盘 | Agent Skill / Web | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/wishboard?style=flat-square&color=111111) |
+| [**kinoform**](https://github.com/buttonsprite/kinoform) | Local-first video editing and reusable styles for humans and AI agents<br/>本地 AI 视频剪辑、参考拆轨与可复用动效风格 | Agent Skill / Tool | **Live** | ![Stars](https://img.shields.io/github/stars/buttonsprite/kinoform?style=flat-square&color=111111) |
 
 ---
 
@@ -48,11 +69,11 @@ I’m trying 100 small life experiments with AI, from travel maps to photo tools
 
 - **AI Agents & Protocols**: Codex, Antigravity, Claude Code, Agent Skills, MCP & Google A2A
 - **Stack**: TypeScript, Next.js, Python, Swift/iOS, Three.js, CAD/Hardware prototyping
-- **Philosophy**: Taste over templates · Real-world constraints · Build in public
+- **Philosophy**: Wish Working · Taste over templates · Build in public
 
 ---
 
 ### Suggest the Next Experiment / 推荐下一个生活实验
 
 Have an everyday itch or playful idea worth building?  
-有什么想用 AI 给生活“来点意思”的小念头？欢迎开 Issue 或在 [小红书「按钮精」](https://xhslink.cn/o/4mAsilbtblo) 聊聊。
+有什么想用 AI 给生活或工作“来点意思”的小念头？欢迎开 Issue 或在 [小红书「按钮精」](https://xhslink.cn/o/4mAsilbtblo) 聊聊。
